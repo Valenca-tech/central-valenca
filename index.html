@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Central do Valença</title>
+<meta name="robots" content="noindex,nofollow"><meta name="theme-color" content="#223261"><link rel="manifest" href="app.webmanifest"><link rel="icon" href="icone-192.png"><link rel="apple-touch-icon" href="icone-192.png"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'"><meta name="description" content="Painel de controle de redes sociais, usado para acompanhar números por rede, contatos por etapa, links com código por post e o calendário de publicações. Tem as abas Início, Contatos, Links, Posts e Conexões, em azul-marinho e roxo. Funciona como um CRM simples de criador de conteúdo.">
+<link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#1A264B);--ink:light-dark(#223261,#F3F2FC);--mut:light-dark(#5A648A,#C2C6E4);--soft:light-dark(#F0EEFB,#26345F);--line:light-dark(#D9D6EF,#3C4A7C);--roxo:light-dark(#5D55A9,#B9B3EE);--on:light-dark(#fff,#1A264B);--al:light-dark(#B3372B,#FFB4A8)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Lato,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,button,.n{font-family:Poppins,system-ui,sans-serif;line-height:1.15;margin:0}h2{font-size:26px;font-weight:700}h3{font-size:17px;font-weight:600}p{margin:0}
+.w{max-width:1160px;margin:auto;padding:0 18px}.mut{color:var(--mut);font-size:14px}
+button{font-size:15px;font-weight:600;min-height:44px;padding:0 18px;border-radius:12px;border:1.5px solid var(--line);background:transparent;color:var(--ink);cursor:pointer}button.p{background:var(--roxo);border-color:var(--roxo);color:var(--on)}
+:focus-visible{outline:3px solid var(--roxo);outline-offset:2px}[hidden]{display:none!important}
+input,select,textarea{font:16px Lato,sans-serif;width:100%;min-height:44px;padding:9px 12px;border-radius:10px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink)}label{display:block;font-size:14px;font-weight:700}label>*{margin-top:4px;font-weight:400}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>header{background:#223261;color:#fff}header .w{display:flex;justify-content:space-between;align-items:center;gap:12px;padding-top:16px;padding-bottom:12px}header button{flex:none}h1{font-size:clamp(20px,5vw,24px);font-weight:700}header p{color:#CFCBF5;font-size:14px}
+nav{background:#223261;position:sticky;top:0;z-index:5}nav .w{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}nav button{flex:none;border:0;border-radius:0;color:#CFCBF5;padding:0 14px;border-bottom:4px solid transparent}nav button[aria-current=page]{color:#fff;border-color:#B9B3EE}
+main.w{padding-top:28px;padding-bottom:70px}section>*+*{margin-top:18px}.top{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}</style>
+<header><div class="w"><div><h1>Central do Valença</h1><p id="sub">Carregando seus dados…</p></div><button class="p" id="novo" style="background:#B9B3EE;border-color:#B9B3EE;color:#223261">Novo contato</button></div></header>
+<nav aria-label="Telas"><div class="w" id="nav"></div></nav>
+<main class="w">
+<style>
+.fun{display:grid;gap:10px}.fun div{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;min-height:62px;padding:8px 18px;border-radius:14px;position:relative;overflow:hidden;background:var(--soft)}.fun i{position:absolute;inset:0 auto 0 0;background:var(--roxo);opacity:.26}.fun span,.fun b{position:relative}.fun b{font:700 28px Poppins,sans-serif}
+.kp{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:20px 26px}.kp b{display:block;font:700 34px/1.1 Poppins,sans-serif}.kp span{font-size:14px;color:var(--mut)}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:34px}.cols>div>*+*{margin-top:12px}
+.li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 12px;align-items:center;padding:12px 0;border-bottom:1px solid var(--line);width:100%;text-align:left;border-radius:0;border-width:0 0 1px;font:inherit;min-height:56px}.li strong{font-weight:700;display:block}
+.tag{font-size:13px;font-weight:700;padding:3px 10px;border-radius:99px;background:var(--soft);white-space:nowrap}.tag.a{background:var(--roxo);color:var(--on)}
+.bar{display:grid;grid-template-columns:minmax(0,1fr) 62px;gap:2px 10px;align-items:center;font-size:15px}.bar i{display:block;height:10px;border-radius:0 6px 6px 0;background:var(--roxo);grid-column:1/-1}.bar b{text-align:right}
+.kan{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(200px,1fr);gap:14px;overflow-x:auto;padding-bottom:10px}.kan>div{background:var(--soft);border-radius:16px;padding:14px;min-height:180px}.kan h3{display:flex;justify-content:space-between;margin-bottom:10px}
+.ct{display:block;width:100%;text-align:left;background:var(--bg);border:0;border-radius:12px;padding:12px;margin-top:8px;font:15px/1.4 Lato,system-ui,sans-serif;min-height:0}.ct strong{display:block;font-size:16px}
+.lk{padding:16px 0;border-bottom:1px solid var(--line);display:grid;gap:8px}.lk code{font-size:14px;overflow-wrap:anywhere;background:var(--soft);padding:10px 12px;border-radius:10px}.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.avi{background:var(--soft);border-radius:16px;padding:16px 18px}.avi>*+*{margin-top:6px}
+dialog{border:0;border-radius:20px;background:var(--bg);color:var(--ink);width:min(560px,calc(100vw - 24px));padding:22px;max-height:90vh;overflow:auto}dialog::backdrop{background:#223261b0}form{display:grid;gap:14px;margin-top:14px}.g2{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px}#erro{color:var(--al);font-weight:700}
+</style>
+<section id="t-inicio"></section><section id="t-contatos" hidden></section><section id="t-links" hidden></section><section id="t-posts" hidden></section><section id="t-conexoes" hidden></section>
+</main>
+<dialog id="dlg" aria-labelledby="dt"><h2 id="dt"></h2><form id="fm"></form></dialog>
+<input id="arq" type="file" accept="application/json,.json" hidden>
+<script src="dados.js"></script><script src="app.js"></script></body></html>
